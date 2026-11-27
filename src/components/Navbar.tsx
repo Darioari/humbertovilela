@@ -50,7 +50,7 @@ export function Navbar() {
               Dr. Humberto Vilela
             </span>
             <span className="hidden md:inline text-[11px] uppercase tracking-[0.16em] text-[#a67c46] font-medium">
-              Ombro
+              Ortopedia
             </span>
           </Link>
 

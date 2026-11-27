@@ -14,8 +14,9 @@ export function Footer() {
               {DOCTOR_INFO.specialty}
             </p>
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
-              Diagnóstico criterioso e tratamento individualizado do ombro em
-              Ribeirão Preto. {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe}.
+              Ortopedia e Traumatologia com atendimento ético, diagnóstico
+              criterioso e precisão cirúrgica internacional em Ribeirão Preto.{" "}
+              {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe}.
             </p>
           </div>
 

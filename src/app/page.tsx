@@ -62,22 +62,23 @@ export default function HomePage() {
                 <Reveal delay={0.05}>
                   <span className="inline-flex items-center gap-2 rounded-[6px] bg-white/90 backdrop-blur-md ring-1 ring-[#0b1d33]/10 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-[#a67c46] font-semibold">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#a67c46]" />
-                    Ortopedia e Cirurgia do Ombro • Ribeirão Preto
+                    Ortopedia e Traumatologia • Ribeirão Preto
                   </span>
                 </Reveal>
 
                 <Reveal delay={0.15}>
                   <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.6rem] leading-[1.06] tracking-tight text-[#0b1d33] font-normal">
-                    Precisão cirúrgica internacional e critério médico para
-                    cuidar do seu ombro.
+                    Precisão cirúrgica internacional e critério médico em
+                    Ortopedia.
                   </h1>
                 </Reveal>
 
                 <Reveal delay={0.25}>
                   <p className="text-base sm:text-lg text-slate-700 leading-relaxed max-w-[54ch]">
-                    Formação nos principais centros da Europa e Estados Unidos,
-                    mestrado pela USP e mais de duas décadas dedicadas ao
-                    diagnóstico preciso e ao tratamento individualizado.
+                    Especialista em Ortopedia e Traumatologia com atuação em
+                    Cirurgia do Ombro e Cotovelo, formação nos principais centros
+                    da Europa e EUA, mestrado pela USP e mais de duas décadas de
+                    experiência.
                   </p>
                 </Reveal>
 
@@ -276,12 +277,12 @@ export default function HomePage() {
               <div className="max-w-xl space-y-3">
                 <Reveal delay={0.05}>
                   <span className="inline-flex items-center gap-2 rounded-[6px] bg-white/10 ring-1 ring-white/15 px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-[#d7b686] font-semibold">
-                    Lesões e Tratamentos
+                    Ortopedia Especializada
                   </span>
                 </Reveal>
                 <Reveal delay={0.15}>
                   <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] leading-[1.12] font-normal">
-                    Cuidado especializado para cada patologia do ombro
+                    Diagnóstico e tratamento das principais lesões ortopédicas
                   </h2>
                 </Reveal>
               </div>

@@ -78,15 +78,15 @@ export default function DrHumbertoPage() {
               </Reveal>
               <Reveal delay={0.15}>
                 <h2 className="font-serif text-3xl sm:text-4xl text-[#0b1d33] font-normal leading-[1.15]">
-                  Mais de duas décadas dedicadas ao ombro em Ribeirão Preto.
+                  Mais de duas décadas dedicadas à Ortopedia em Ribeirão Preto.
                 </h2>
               </Reveal>
               <Reveal delay={0.2}>
                 <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-                  Sua prática une o rigor acadêmico da escola paulista à
-                  vivência cirúrgica nos principais centros da Europa e dos
-                  Estados Unidos, com foco na precisão diagnóstica e no respeito
-                  à individualidade de cada paciente.
+                  Especialista em Ortopedia e Traumatologia com subespecialidade
+                  em Cirurgia do Ombro e Cotovelo, sua prática une o rigor
+                  acadêmico da escola paulista à vivência cirúrgica nos
+                  principais centros da Europa e dos Estados Unidos.
                 </p>
               </Reveal>
               <Reveal delay={0.25}>

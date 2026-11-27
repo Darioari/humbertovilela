@@ -43,15 +43,14 @@ export function BlogExplorer() {
 
           <Reveal delay={0.15}>
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.25rem] leading-[1.08] text-[#0b1d33] font-normal">
-              Informações claras para a saúde do seu ombro
+              Informações claras em Ortopedia e saúde articular
             </h1>
           </Reveal>
 
           <Reveal delay={0.25}>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-lg">
-              Artigos educativos sobre reabilitação, doenças do ombro e
-              orientações práticas baseadas em mais de 20 anos de experiência
-              clínica.
+              Artigos educativos sobre ortopedia, reabilitação e orientações
+              práticas baseadas em mais de 20 anos de experiência clínica.
             </p>
           </Reveal>
 

@@ -20,11 +20,11 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(DOCTOR_INFO.siteUrl),
   title: {
-    default: `${DOCTOR_INFO.shortName} | Ortopedia e Cirurgia do Ombro em Ribeirão Preto`,
-    template: `%s | ${DOCTOR_INFO.shortName} — Cirurgia do Ombro`,
+    default: `${DOCTOR_INFO.shortName} | Ortopedia e Traumatologia em Ribeirão Preto`,
+    template: `%s | ${DOCTOR_INFO.shortName} — Ortopedia`,
   },
   description:
-    "Dr. Humberto Vilela de Castro e Silva (CRM-SP 92937 • RQE 56611). Ortopedista especialista em ombro e cotovelo em Ribeirão Preto. Formação internacional em 7 países, Mestrado pela USP e foco no tratamento individualizado.",
+    "Dr. Humberto Vilela de Castro e Silva (CRM-SP 92937 • RQE 56611). Médico especialista em Ortopedia e Traumatologia em Ribeirão Preto, com subespecialidade em Cirurgia do Ombro e Cotovelo, formação internacional em 7 países e Mestrado pela USP.",
   keywords: [
     "ortopedista especialista em ombro Ribeirão Preto",
     "cirurgia do ombro Ribeirão Preto",

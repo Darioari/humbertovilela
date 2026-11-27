@@ -36,7 +36,7 @@ export interface GalleryItem {
 export const DOCTOR_INFO = {
   name: "Dr. Humberto Vilela de Castro e Silva",
   shortName: "Dr. Humberto Vilela",
-  specialty: "Ortopedia e Cirurgia do Ombro e Cotovelo",
+  specialty: "Ortopedia e Traumatologia • Cirurgia do Ombro e Cotovelo",
   crm: "CRM-SP 92937",
   rqe: "RQE 56611",
   societies: "Membro Titular SBOT e SBCOC",
@@ -62,7 +62,7 @@ export const DOCTOR_INFO = {
 export const AUTHORITY_PILLARS = [
   {
     metric: "+20 Anos",
-    label: "de experiência dedicada ao ombro",
+    label: "de experiência em ortopedia e traumatologia",
   },
   {
     metric: "7 Países",

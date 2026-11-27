@@ -7,6 +7,7 @@ import { Reveal } from "@/components/Reveal";
 import { BLOG_POSTS } from "@/data/blog";
 import { DOCTOR_INFO } from "@/data/doctor";
 import { getBlogPostJsonLd } from "@/lib/schema";
+import { assetPath } from "@/lib/assets";
 
 export const dynamicParams = false;
 
@@ -111,7 +112,7 @@ export default async function BlogPostPage({
             <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8 mt-12">
               <div className="rounded-2xl overflow-hidden aspect-[16/9] max-h-[540px] bg-white ring-1 ring-[#0b1d33]/[0.06]">
                 <img
-                  src={post.image}
+                  src={assetPath(post.image)}
                   alt={post.title}
                   className="w-full h-full object-cover"
                 />
@@ -166,7 +167,7 @@ export default async function BlogPostPage({
                   <div>
                     <div className="relative rounded-xl overflow-hidden aspect-[16/10] bg-slate-100">
                       <img
-                        src={rel.image}
+                        src={assetPath(rel.image)}
                         alt={rel.title}
                         className="w-full h-full object-cover"
                       />
@@ -244,7 +245,7 @@ export default async function BlogPostPage({
               <div className="lg:col-span-5">
                 <div className="rounded-xl overflow-hidden aspect-[4/3] bg-[#132a47]">
                   <img
-                    src="/images/hero-ortopedia-ombro.jpg"
+                    src={assetPath("/images/hero-ortopedia-ombro.jpg")}
                     alt="Atendimento médico — Dr. Humberto Vilela"
                     className="w-full h-full object-cover"
                   />

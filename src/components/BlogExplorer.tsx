@@ -6,6 +6,7 @@ import { Heart, Search } from "lucide-react";
 import { BLOG_CATEGORIES, BLOG_POSTS } from "@/data/blog";
 import { DOCTOR_INFO } from "@/data/doctor";
 import { Reveal } from "@/components/Reveal";
+import { assetPath } from "@/lib/assets";
 
 export function BlogExplorer() {
   const [selectedCategory, setSelectedCategory] = useState<string>("Todos os Artigos");
@@ -70,7 +71,7 @@ export function BlogExplorer() {
         <Reveal delay={0.15} className="lg:col-span-6">
           <div className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-white ring-1 ring-[#0b1d33]/[0.06]">
             <img
-              src="/images/clinica-vivant-ribeirao.jpg"
+              src={assetPath("/images/clinica-vivant-ribeirao.jpg")}
               alt="Consultório Dr. Humberto Vilela — Jornal Clínico"
               className="w-full h-full object-cover"
             />
@@ -92,7 +93,7 @@ export function BlogExplorer() {
           <div className="lg:col-span-6 p-3 sm:p-4">
             <div className="rounded-xl overflow-hidden h-full min-h-[260px] lg:min-h-[360px] bg-slate-100">
               <img
-                src={featuredPost.image}
+                src={assetPath(featuredPost.image)}
                 alt={featuredPost.title}
                 className="w-full h-full object-cover"
               />
@@ -178,7 +179,7 @@ export function BlogExplorer() {
                   <div>
                     <div className="relative rounded-xl overflow-hidden aspect-[16/10] bg-slate-100">
                       <img
-                        src={post.image}
+                        src={assetPath(post.image)}
                         alt={post.title}
                         className="w-full h-full object-cover"
                       />

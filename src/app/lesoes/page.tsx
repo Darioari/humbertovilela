@@ -12,6 +12,7 @@ import {
   PATHOLOGIES,
   TECHNICAL_PROCEDURES,
 } from "@/data/doctor";
+import { assetPath } from "@/lib/assets";
 
 export const metadata: Metadata = {
   title: "Lesões e Tratamentos do Ombro",
@@ -79,7 +80,7 @@ export default function LesoesPage() {
                   <article className="rounded-3xl bg-[#faf9f6] p-3 h-full flex flex-col ring-1 ring-[#0b1d33]/[0.05]">
                     <div className="rounded-2xl overflow-hidden aspect-[16/10] bg-white mb-3 relative">
                       <img
-                        src="/images/ombro-anatomia-editorial.jpg"
+                        src={assetPath("/images/ombro-anatomia-editorial.jpg")}
                         alt={pathology.title}
                         className="w-full h-full object-cover"
                       />

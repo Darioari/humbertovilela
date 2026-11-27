@@ -21,6 +21,7 @@ import {
   PATHOLOGIES,
 } from "@/data/doctor";
 import { getHomeJsonLd } from "@/lib/schema";
+import { assetPath } from "@/lib/assets";
 
 const STEP_ICONS = [Calendar, Stethoscope, FileSearch, HeartHandshake];
 
@@ -41,7 +42,7 @@ export default function HomePage() {
         <section className="relative min-h-[92dvh] flex items-end pb-14 pt-32 lg:pb-20 overflow-hidden bg-[#faf9f6]">
           <div className="absolute inset-0">
             <img
-              src="/images/hero-ortopedia-ombro.jpg"
+              src={assetPath("/images/hero-ortopedia-ombro.jpg")}
               alt="Atendimento ortopédico especializado em cirurgia do ombro — Dr. Humberto Vilela"
               className="w-full h-full object-cover object-center"
             />
@@ -177,7 +178,7 @@ export default function HomePage() {
               <Reveal delay={0.08} className="lg:col-span-7">
                 <div className="relative rounded-2xl overflow-hidden aspect-[16/10] bg-[#0b1d33] group">
                   <img
-                    src="/images/clinica-vivant-ribeirao.jpg"
+                    src={assetPath("/images/clinica-vivant-ribeirao.jpg")}
                     alt="Consultório Clínica Vivant em Ribeirão Preto"
                     className="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
                   />
@@ -198,7 +199,7 @@ export default function HomePage() {
                 <div className="rounded-2xl bg-white p-7 sm:p-8 h-full flex flex-col justify-between ring-1 ring-[#0b1d33]/[0.05]">
                   <div className="rounded-xl overflow-hidden aspect-[16/9] bg-[#faf9f6] mb-6">
                     <img
-                      src="/images/ombro-anatomia-editorial.jpg"
+                      src={assetPath("/images/ombro-anatomia-editorial.jpg")}
                       alt="Ilustração anatômica da articulação do ombro"
                       className="w-full h-full object-cover"
                     />

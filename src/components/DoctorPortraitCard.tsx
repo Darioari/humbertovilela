@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { DOCTOR_INFO } from "@/data/doctor";
+import { assetPath } from "@/lib/assets";
 
 export function DoctorPortraitCard() {
   const [useFallback, setUseFallback] = useState(false);
@@ -10,11 +11,11 @@ export function DoctorPortraitCard() {
     <div className="rounded-[2rem] bg-[#0b1d33]/[0.04] ring-1 ring-[#0b1d33]/[0.07] p-2">
       <div className="relative rounded-[calc(2rem-0.5rem)] overflow-hidden bg-[#0b1d33] aspect-[4/4.8] shadow-[inset_0_1px_1px_rgba(255,255,255,0.15)]">
         <img
-          src={
+          src={assetPath(
             useFallback
               ? "/images/clinica-vivant-ribeirao.jpg"
               : "/images/dr-humberto.jpg"
-          }
+          )}
           alt={`${DOCTOR_INFO.name} — ${DOCTOR_INFO.specialty}`}
           onError={() => {
             if (!useFallback) setUseFallback(true);

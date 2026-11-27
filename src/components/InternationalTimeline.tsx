@@ -12,6 +12,7 @@ import {
   Users,
 } from "lucide-react";
 import { GALLERY_ITEMS, INTERNATIONAL_TIMELINE } from "@/data/doctor";
+import { assetPath } from "@/lib/assets";
 
 export function InternationalTimeline() {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -151,7 +152,7 @@ export function InternationalTimeline() {
                   >
                     {!brokenImages[currentPhoto.id] ? (
                       <img
-                        src={currentPhoto.image}
+                        src={assetPath(currentPhoto.image)}
                         alt={`${currentPhoto.title} — ${currentPhoto.location}`}
                         onError={() =>
                           setBrokenImages((prev) => ({

@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: "Dr. Humberto", href: "/dr-humberto/" },
   { label: "Trajetória", href: "/trajetoria/" },
   { label: "Lesões", href: "/lesoes/" },
+  { label: "Blog", href: "/blog/" },
   { label: "Consulta", href: "/consulta/" },
   { label: "Contato", href: "/contato/" },
 ];

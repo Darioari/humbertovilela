@@ -1,4 +1,5 @@
 import { DOCTOR_INFO, HOME_FAQS, PATHOLOGIES, Pathology } from "@/data/doctor";
+import { BlogPost } from "@/data/blog";
 
 export function getHomeJsonLd() {
   const physicianId = `${DOCTOR_INFO.siteUrl}/#physician`;
@@ -186,6 +187,82 @@ export function getPathologyJsonLd(pathology: Pathology) {
             },
           ]
         : []),
+    ],
+  };
+}
+
+export function getBlogIndexJsonLd(posts: BlogPost[]) {
+  const url = `${DOCTOR_INFO.siteUrl}/blog/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Blog",
+        "@id": url,
+        url,
+        name: `Jornal Clínico — ${DOCTOR_INFO.shortName}`,
+        description:
+          "Artigos educativos sobre doenças do ombro, reabilitação pós-operatória e conduta ortopédica criteriosa em Ribeirão Preto.",
+        inLanguage: "pt-BR",
+        publisher: {
+          "@type": "Physician",
+          "@id": `${DOCTOR_INFO.siteUrl}/#physician`,
+          name: DOCTOR_INFO.name,
+        },
+        blogPost: posts.map((post) => ({
+          "@type": "BlogPosting",
+          headline: post.title,
+          url: `${DOCTOR_INFO.siteUrl}/blog/${post.slug}/`,
+          datePublished: post.dateISO,
+          image: `${DOCTOR_INFO.siteUrl}${post.image}`,
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Início", item: DOCTOR_INFO.siteUrl },
+          { "@type": "ListItem", position: 2, name: "Blog", item: url },
+        ],
+      },
+    ],
+  };
+}
+
+export function getBlogPostJsonLd(post: BlogPost) {
+  const url = `${DOCTOR_INFO.siteUrl}/blog/${post.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": url,
+        url,
+        headline: post.title,
+        description: post.excerpt,
+        image: `${DOCTOR_INFO.siteUrl}${post.image}`,
+        datePublished: post.dateISO,
+        dateModified: post.dateISO,
+        inLanguage: "pt-BR",
+        articleSection: post.category,
+        author: {
+          "@type": "Physician",
+          "@id": `${DOCTOR_INFO.siteUrl}/#physician`,
+          name: DOCTOR_INFO.name,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: DOCTOR_INFO.shortName,
+          url: DOCTOR_INFO.siteUrl,
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Início", item: DOCTOR_INFO.siteUrl },
+          { "@type": "ListItem", position: 2, name: "Blog", item: `${DOCTOR_INFO.siteUrl}/blog/` },
+          { "@type": "ListItem", position: 3, name: post.title, item: url },
+        ],
+      },
     ],
   };
 }

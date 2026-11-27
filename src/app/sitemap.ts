@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { DOCTOR_INFO, PATHOLOGIES } from "@/data/doctor";
+import { BLOG_POSTS } from "@/data/blog";
 
 export const dynamic = "force-static";
 
@@ -11,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${DOCTOR_INFO.siteUrl}/dr-humberto/`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${DOCTOR_INFO.siteUrl}/trajetoria/`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${DOCTOR_INFO.siteUrl}/lesoes/`, lastModified, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${DOCTOR_INFO.siteUrl}/blog/`, lastModified, changeFrequency: "weekly", priority: 0.9 },
     { url: `${DOCTOR_INFO.siteUrl}/consulta/`, lastModified, changeFrequency: "monthly", priority: 0.85 },
     { url: `${DOCTOR_INFO.siteUrl}/contato/`, lastModified, changeFrequency: "monthly", priority: 0.85 },
   ];
@@ -22,5 +24,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [...mainPages, ...pathologyEntries];
+  const blogEntries: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
+    url: `${DOCTOR_INFO.siteUrl}/blog/${post.slug}/`,
+    lastModified,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  return [...mainPages, ...pathologyEntries, ...blogEntries];
 }

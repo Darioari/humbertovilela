@@ -40,6 +40,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/blog/" className="hover:text-white transition-colors">
+                  Blog / Jornal Clínico
+                </Link>
+              </li>
+              <li>
                 <Link href="/consulta/" className="hover:text-white transition-colors">
                   Como Funciona a Consulta
                 </Link>

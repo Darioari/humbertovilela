@@ -13,6 +13,7 @@ import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { BookingBanner } from "@/components/BookingBanner";
+import { AnimatedOrthoPillars } from "@/components/AnimatedOrthoIcons";
 import {
   AUTHORITY_PILLARS,
   CONSULTATION_STEPS,
@@ -296,6 +297,8 @@ export default function HomePage() {
                 </Link>
               </Reveal>
             </div>
+
+            <AnimatedOrthoPillars />
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {PATHOLOGIES.slice(0, 6).map((pathology, idx) => (

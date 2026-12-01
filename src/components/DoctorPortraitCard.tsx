@@ -14,7 +14,7 @@ export function DoctorPortraitCard() {
           src={assetPath(
             useFallback
               ? "/images/clinica-vivant-ribeirao.jpg"
-              : "/images/dr-humberto.jpg"
+              : "/images/dr-humberto-consultorio.webp"
           )}
           alt={`${DOCTOR_INFO.name} — ${DOCTOR_INFO.specialty}`}
           onError={() => {

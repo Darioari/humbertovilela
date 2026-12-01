@@ -70,7 +70,7 @@ export function BlogExplorer() {
         <Reveal delay={0.15} className="lg:col-span-6">
           <div className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-white ring-1 ring-[#0b1d33]/[0.06]">
             <img
-              src={assetPath("/images/clinica-vivant-ribeirao.jpg")}
+              src={assetPath("/images/clinica-sala-espera.webp")}
               alt="Consultório Dr. Humberto Vilela — Jornal Clínico"
               className="w-full h-full object-cover"
             />

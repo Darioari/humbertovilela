@@ -1,9 +1,10 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  ArrowUpRight,
+  Award,
   Calendar,
   FileSearch,
+  Globe2,
   HeartHandshake,
   ShieldCheck,
   Stethoscope,
@@ -11,6 +12,7 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
+import { CountUp } from "@/components/CountUp";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { BookingBanner } from "@/components/BookingBanner";
 import { AnimatedOrthoPillars } from "@/components/AnimatedOrthoIcons";
@@ -39,43 +41,67 @@ export default function HomePage() {
       <Navbar />
 
       <main className="flex-1">
-        {/* 1. HERO FULL-BLEED COM IMAGEM GRANDE DE ORTOPEDIA */}
-        <section className="relative min-h-[92dvh] flex items-end pb-14 pt-32 lg:pb-20 overflow-hidden bg-[#faf9f6]">
+        {/* 1. HERO FULL-BLEED — AZUL, DOURADO E BRANCO */}
+        <section className="relative min-h-[94dvh] flex items-center pt-24 pb-10 lg:pt-28 lg:pb-12 overflow-hidden bg-[#0b1d33] text-white">
           <div className="absolute inset-0">
             <img
-              src={assetPath("/images/hero-ortopedia-ombro.jpg")}
-              alt="Atendimento ortopédico especializado em cirurgia do ombro — Dr. Humberto Vilela"
-              className="w-full h-full object-cover object-center"
+              src={assetPath("/images/bg-dr-humberto.webp")}
+              alt="Recepção da Clínica Vivant em Ribeirão Preto — Dr. Humberto Vilela"
+              className="w-full h-full object-cover object-center opacity-35"
             />
             <div
-              className="absolute inset-0 bg-gradient-to-r from-[#faf9f6] via-[#faf9f6]/88 to-[#faf9f6]/15 lg:to-transparent"
+              className="absolute inset-0 bg-[linear-gradient(105deg,rgba(11,29,51,0.97)_0%,rgba(11,29,51,0.90)_40%,rgba(11,29,51,0.52)_72%,rgba(11,29,51,0.22)_100%)]"
               aria-hidden="true"
             />
             <div
-              className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#faf9f6] via-[#faf9f6]/60 to-transparent"
+              className="absolute -top-24 right-[8%] w-[520px] h-[520px] rounded-full bg-[#d7b686]/12 blur-3xl pointer-events-none"
+              aria-hidden="true"
+            />
+            <div
+              className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0b1d33] via-[#0b1d33]/65 to-transparent"
               aria-hidden="true"
             />
           </div>
 
           <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
-              <div className="lg:col-span-7 space-y-6">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              {/* Coluna Esquerda: Autoridade, Título, CTAs e Números */}
+              <div className="lg:col-span-7 relative z-20 space-y-6">
                 <Reveal delay={0.05}>
-                  <span className="inline-flex items-center gap-2 rounded-[6px] bg-white/90 backdrop-blur-md ring-1 ring-[#0b1d33]/10 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-[#a67c46] font-semibold">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#a67c46]" />
-                    Ortopedia e Traumatologia • Ribeirão Preto
+                  <span className="inline-flex items-center gap-2.5 rounded-full bg-[#d7b686]/12 border border-[#d7b686]/30 px-4 py-1.5 text-[10px] uppercase tracking-[0.2em] text-[#d7b686] font-semibold">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#d7b686] animate-pulse" />
+                    Referência em Ombro &amp; Cotovelo • Ribeirão Preto
                   </span>
                 </Reveal>
 
-                <Reveal delay={0.15}>
-                  <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.6rem] leading-[1.06] tracking-tight text-[#0b1d33] font-normal">
-                    Precisão cirúrgica internacional e critério médico em
-                    Ortopedia.
+                <Reveal delay={0.12}>
+                  <h1 className="font-serif tracking-tight">
+                    <span className="block font-sans text-base sm:text-lg font-medium text-slate-300/80 mb-1.5">
+                      Dr.
+                    </span>
+                    <span className="block text-[2.45rem] sm:text-5xl lg:text-[3.4rem] xl:text-[3.95rem] leading-[1.02] whitespace-nowrap">
+                      <span className="font-normal text-white">Humberto </span>
+                      <span className="font-bold bg-gradient-to-r from-white via-[#d7b686] to-[#a67c46] bg-clip-text text-transparent">
+                        Vilela
+                      </span>
+                    </span>
                   </h1>
                 </Reveal>
 
-                <Reveal delay={0.25}>
-                  <p className="text-base sm:text-lg text-slate-700 leading-relaxed max-w-[54ch]">
+                <Reveal delay={0.18}>
+                  <p className="text-[11px] uppercase tracking-[0.2em] font-semibold text-slate-300 flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                    <span>Ortopedia</span>
+                    <span className="text-[#d7b686]">•</span>
+                    <span>Traumatologia</span>
+                    <span className="text-[#d7b686]">•</span>
+                    <span>Cirurgia do Ombro</span>
+                    <span className="text-[#d7b686]">•</span>
+                    <span>Cotovelo</span>
+                  </p>
+                </Reveal>
+
+                <Reveal delay={0.24}>
+                  <p className="text-sm sm:text-base text-slate-200/85 leading-relaxed max-w-[52ch]">
                     Especialista em Ortopedia e Traumatologia com atuação em
                     Cirurgia do Ombro e Cotovelo, formação nos principais centros
                     da Europa e EUA, mestrado pela USP e mais de duas décadas de
@@ -83,67 +109,185 @@ export default function HomePage() {
                   </p>
                 </Reveal>
 
-                <Reveal delay={0.35}>
-                  <div className="pt-2 flex flex-wrap items-center gap-4">
+                <Reveal delay={0.28}>
+                  <p className="text-[11px] uppercase tracking-[0.16em] text-slate-400 font-semibold">
+                    {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe}
+                  </p>
+                </Reveal>
+
+                <Reveal delay={0.32}>
+                  <div className="pt-1 flex flex-wrap items-center gap-4">
                     <a
                       href={DOCTOR_INFO.whatsappUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-3 rounded-lg bg-[#0b1d33] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-[0_14px_32px_-10px_rgba(11,29,51,0.4)] transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#132a47] active:scale-[0.98]"
+                      className="inline-flex items-center gap-3 rounded-full bg-[#d7b686] hover:bg-[#c8a36e] px-7 py-3.5 text-xs sm:text-sm font-bold uppercase tracking-[0.12em] text-[#0b1d33] shadow-[0_16px_36px_-10px_rgba(215,182,134,0.5)] transition-all duration-300 active:scale-[0.98]"
                     >
-                      <span>Agendar Consulta</span>
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#d7b686]" />
+                      <span>Agende sua Consulta</span>
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#0b1d33]" />
                     </a>
 
                     <Link
                       href="/trajetoria/"
-                      className="inline-flex items-center gap-2 rounded-lg bg-white/85 backdrop-blur-md ring-1 ring-[#0b1d33]/10 px-5 py-3.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#0b1d33] hover:bg-white transition-all"
+                      className="inline-flex items-center gap-2 rounded-full bg-white/[0.08] hover:bg-white/[0.15] backdrop-blur-md border border-white/20 px-6 py-3.5 text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-white transition-all duration-300"
                     >
-                      <span>Trajetória Internacional</span>
-                      <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.5} />
+                      <span>Saiba mais</span>
+                      <ArrowRight className="w-4 h-4" strokeWidth={1.6} />
                     </Link>
+                  </div>
+                </Reveal>
+
+                <Reveal delay={0.38}>
+                  <div className="mt-4 pt-6 border-t border-white/10 grid grid-cols-3 divide-x divide-[#d7b686]/25 max-w-lg">
+                    <div className="pr-4 sm:pr-6">
+                      <p className="font-serif text-2xl sm:text-4xl font-normal text-[#d7b686] leading-none">
+                        <CountUp target={20} prefix="+" durationMs={1500} />
+                      </p>
+                      <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80">
+                        Anos de Exp.
+                      </p>
+                    </div>
+                    <div className="px-4 sm:px-6">
+                      <p className="font-serif text-2xl sm:text-4xl font-normal text-[#d7b686] leading-none">
+                        <CountUp target={7} durationMs={1100} />
+                      </p>
+                      <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80">
+                        Países de Formação
+                      </p>
+                    </div>
+                    <div className="pl-4 sm:pl-6">
+                      <p className="font-serif text-2xl sm:text-4xl font-normal text-[#d7b686] leading-none">
+                        USP
+                      </p>
+                      <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80">
+                        Mestrado &amp; EPM
+                      </p>
+                    </div>
                   </div>
                 </Reveal>
               </div>
 
-              <div className="lg:col-span-5 flex lg:justify-end">
-                <Reveal delay={0.3} className="w-full max-w-sm">
-                  <div className="rounded-2xl bg-white/92 backdrop-blur-xl p-6 shadow-[0_24px_50px_-16px_rgba(11,29,51,0.14)] ring-1 ring-[#0b1d33]/[0.06]">
-                    <div className="flex items-center justify-between gap-2 text-xs font-semibold text-[#a67c46]">
-                      <span className="inline-flex items-center gap-1.5">
-                        <ShieldCheck className="w-4 h-4" strokeWidth={1.5} />
-                        {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe}
-                      </span>
-                      <span className="text-[11px] text-slate-400">
-                        SBOT • SBCOC
-                      </span>
-                    </div>
+              {/* Coluna Direita (Mobile/Tablet): Retrato grande empilhado com mesmas informações */}
+              <div className="lg:hidden relative flex flex-col items-center justify-end">
+                <Reveal delay={0.2} className="relative w-full flex justify-center">
+                  <div className="relative w-80 sm:w-[400px] pointer-events-none select-none">
+                    <div
+                      className="absolute inset-x-8 top-10 bottom-4 rounded-full bg-[#d7b686]/15 blur-3xl"
+                      aria-hidden="true"
+                    />
+                    <img
+                      src={assetPath("/images/dr-humberto-cutout.webp")}
+                      alt={`${DOCTOR_INFO.name} — ${DOCTOR_INFO.specialty}`}
+                      className="relative z-10 w-full h-auto object-contain object-bottom drop-shadow-[0_24px_48px_rgba(0,0,0,0.5)] animate-float-portrait"
+                    />
 
-                    <p className="mt-3 font-serif text-base text-[#0b1d33] leading-relaxed italic">
-                      “Saber quando operar, como operar e, principalmente,
-                      quando não operar faz parte da verdadeira excelência
-                      médica.”
-                    </p>
-
-                    <div className="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                    {/* Card flutuante superior (Mobile) */}
+                    <div className="flex items-center gap-2.5 absolute left-0 sm:-left-4 top-[50%] z-20 rounded-xl bg-[#0b1d33]/80 backdrop-blur-xl border border-white/15 px-3 py-2 shadow-[0_12px_32px_rgba(0,0,0,0.45)] animate-float-card">
+                      <span className="w-7 h-7 rounded-lg bg-[#d7b686]/15 border border-[#d7b686]/30 flex items-center justify-center text-[#d7b686] shrink-0">
+                        <Globe2 className="w-3.5 h-3.5" strokeWidth={1.6} />
+                      </span>
                       <div>
-                        <p className="text-sm font-semibold text-[#0b1d33]">
-                          {DOCTOR_INFO.shortName}
+                        <p className="text-[9px] text-slate-300 leading-tight">
+                          Formação
                         </p>
-                        <p className="text-xs text-slate-500">
-                          Clínica Vivant • Ribeirão Preto
+                        <p className="text-[11px] font-semibold text-white leading-tight mt-0.5">
+                          EUA &amp; Europa
                         </p>
                       </div>
-                      <Link
-                        href="/dr-humberto/"
-                        className="w-8 h-8 rounded-lg bg-[#faf9f6] flex items-center justify-center text-[#0b1d33] hover:bg-[#0b1d33] hover:text-white transition-colors"
-                        aria-label="Conhecer Dr. Humberto"
-                      >
-                        <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
-                      </Link>
+                    </div>
+
+                    {/* Card flutuante inferior (Mobile) */}
+                    <div className="flex items-center gap-2.5 absolute right-0 sm:-right-4 top-[66%] z-20 rounded-xl bg-[#0b1d33]/80 backdrop-blur-xl border border-white/15 px-3 py-2 shadow-[0_12px_32px_rgba(0,0,0,0.45)] animate-float-card-delayed">
+                      <span className="w-7 h-7 rounded-lg bg-[#d7b686]/15 border border-[#d7b686]/30 flex items-center justify-center text-[#d7b686] shrink-0">
+                        <Award className="w-3.5 h-3.5" strokeWidth={1.6} />
+                      </span>
+                      <div>
+                        <p className="text-[9px] text-slate-300 leading-tight">
+                          Prêmio SLAHOC
+                        </p>
+                        <p className="text-[11px] font-semibold text-white leading-tight mt-0.5">
+                          Pesquisa Internacional
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="absolute bottom-3 inset-x-0 z-20 flex justify-center px-2 animate-float-pill">
+                    <div className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5 rounded-full bg-[#061222]/90 backdrop-blur-md border border-white/15 px-3.5 py-2 shadow-lg text-center">
+                      <ShieldCheck
+                        className="w-3.5 h-3.5 text-[#d7b686] shrink-0"
+                        strokeWidth={1.7}
+                      />
+                      <span className="text-[10px] font-bold uppercase tracking-[0.1em] text-[#d7b686]">
+                        {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe}
+                      </span>
+                      <span className="text-[10px] text-slate-300">
+                        {DOCTOR_INFO.societies}
+                      </span>
                     </div>
                   </div>
                 </Reveal>
+              </div>
+            </div>
+          </div>
+
+          {/* Retrato Desktop em escala máxima ocupando toda a altura da dobra */}
+          <div className="hidden lg:flex pointer-events-none select-none absolute bottom-0 right-0 xl:right-[3%] z-10 h-[84dvh] xl:h-[88dvh] items-end justify-end">
+            <div className="relative h-full flex items-end">
+              <div
+                className="absolute inset-x-12 top-16 bottom-6 rounded-full bg-[#d7b686]/15 blur-3xl"
+                aria-hidden="true"
+              />
+              <img
+                src={assetPath("/images/dr-humberto-cutout.webp")}
+                alt={`${DOCTOR_INFO.name} — ${DOCTOR_INFO.specialty}`}
+                className="relative z-10 h-full w-auto max-w-none object-contain object-bottom drop-shadow-[0_24px_54px_rgba(0,0,0,0.55)] animate-float-portrait"
+              />
+
+              {/* Card flutuante superior */}
+              <div className="flex items-center gap-3 absolute left-[4%] xl:left-[2%] top-[48%] z-20 rounded-xl bg-[#0b1d33]/75 backdrop-blur-xl border border-white/15 px-3.5 py-2.5 shadow-[0_12px_32px_rgba(0,0,0,0.45)] animate-float-card">
+                <span className="w-8 h-8 rounded-lg bg-[#d7b686]/15 border border-[#d7b686]/30 flex items-center justify-center text-[#d7b686]">
+                  <Globe2 className="w-4 h-4" strokeWidth={1.6} />
+                </span>
+                <div>
+                  <p className="text-[10px] text-slate-300 leading-tight">
+                    Formação
+                  </p>
+                  <p className="text-xs font-semibold text-white leading-tight mt-0.5">
+                    EUA &amp; Europa
+                  </p>
+                </div>
+              </div>
+
+              {/* Card flutuante inferior */}
+              <div className="flex items-center gap-3 absolute right-6 xl:right-8 top-[64%] z-20 rounded-xl bg-[#0b1d33]/75 backdrop-blur-xl border border-white/15 px-3.5 py-2.5 shadow-[0_12px_32px_rgba(0,0,0,0.45)] animate-float-card-delayed">
+                <span className="w-8 h-8 rounded-lg bg-[#d7b686]/15 border border-[#d7b686]/30 flex items-center justify-center text-[#d7b686]">
+                  <Award className="w-4 h-4" strokeWidth={1.6} />
+                </span>
+                <div>
+                  <p className="text-[10px] text-slate-300 leading-tight">
+                    Prêmio SLAHOC
+                  </p>
+                  <p className="text-xs font-semibold text-white leading-tight mt-0.5">
+                    Pesquisa Internacional
+                  </p>
+                </div>
+              </div>
+
+              {/* Pill inferior de CRM e Sociedades */}
+              <div className="absolute bottom-6 right-6 xl:right-8 z-20 animate-float-pill">
+                <div className="inline-flex items-center gap-2.5 rounded-full bg-[#061222]/88 backdrop-blur-md border border-white/15 px-4 py-2 shadow-lg">
+                  <ShieldCheck
+                    className="w-3.5 h-3.5 text-[#d7b686] shrink-0"
+                    strokeWidth={1.7}
+                  />
+                  <span className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#d7b686]">
+                    {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe}
+                  </span>
+                  <span className="text-[10px] text-slate-300">
+                    {DOCTOR_INFO.societies}
+                  </span>
+                </div>
               </div>
             </div>
           </div>
@@ -180,7 +324,7 @@ export default function HomePage() {
               <Reveal delay={0.08} className="lg:col-span-7">
                 <div className="relative rounded-2xl overflow-hidden aspect-[16/10] bg-[#0b1d33] group">
                   <img
-                    src={assetPath("/images/clinica-vivant-ribeirao.jpg")}
+                    src={assetPath("/images/clinica-lounge.webp")}
                     alt="Consultório Clínica Vivant em Ribeirão Preto"
                     className="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
                   />

@@ -6,6 +6,7 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { Reveal } from "@/components/Reveal";
 import { BookingBanner } from "@/components/BookingBanner";
 import { CONSULTATION_STEPS, DOCTOR_INFO, HOME_FAQS } from "@/data/doctor";
+import { assetPath } from "@/lib/assets";
 
 export const metadata: Metadata = {
   title: "Como Funciona Sua Consulta e Perguntas Frequentes",
@@ -85,6 +86,56 @@ export default function ConsultaPage() {
                   </Reveal>
                 );
               })}
+            </div>
+          </div>
+        </section>
+
+        {/* Ambiente de Atendimento — Fotos Reais da Clínica Vivant */}
+        <section className="py-16 sm:py-20 bg-[#faf9f6] border-t border-[#0b1d33]/[0.06]">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <Reveal className="max-w-2xl space-y-2">
+              <span className="inline-flex items-center gap-2 rounded-[6px] bg-white ring-1 ring-[#0b1d33]/10 px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-[#a67c46] font-semibold">
+                Clínica Vivant • 19º Andar
+              </span>
+              <h2 className="font-serif text-2xl sm:text-3xl text-[#0b1d33] font-normal">
+                Ambiente acolhedor e reservado para sua consulta
+              </h2>
+            </Reveal>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              {[
+                {
+                  src: "/images/bg-dr-humberto.webp",
+                  alt: "Recepção da Clínica Vivant em Ribeirão Preto",
+                  caption: "Recepção Clínica Vivant",
+                },
+                {
+                  src: "/images/clinica-sala-espera.webp",
+                  alt: "Sala de espera confortável para pacientes",
+                  caption: "Sala de Espera",
+                },
+                {
+                  src: "/images/clinica-lounge.webp",
+                  alt: "Lounge de atendimento da Clínica Vivant",
+                  caption: "Lounge de Atendimento",
+                },
+              ].map((photo, idx) => (
+                <Reveal key={photo.src} delay={idx * 0.08}>
+                  <figure className="group rounded-2xl bg-white p-2 ring-1 ring-[#0b1d33]/[0.06] overflow-hidden">
+                    <div className="overflow-hidden rounded-xl aspect-[4/3]">
+                      <img
+                        src={assetPath(photo.src)}
+                        alt={photo.alt}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                        loading="lazy"
+                      />
+                    </div>
+                    <figcaption className="px-2 py-2.5 text-xs font-medium text-slate-600">
+                      {photo.caption}
+                    </figcaption>
+                  </figure>
+                </Reveal>
+              ))}
             </div>
           </div>
         </section>

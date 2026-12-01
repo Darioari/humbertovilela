@@ -4,6 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
 import { DOCTOR_INFO } from "@/data/doctor";
+import { assetPath } from "@/lib/assets";
 
 export const metadata: Metadata = {
   title: "Contato e Localização em Ribeirão Preto",
@@ -141,6 +142,46 @@ export default function ContatoPage() {
                 </div>
               </div>
             </Reveal>
+
+            <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+              <Reveal delay={0.1}>
+                <figure className="rounded-2xl bg-white p-2.5 ring-1 ring-[#0b1d33]/[0.05] overflow-hidden">
+                  <div className="overflow-hidden rounded-xl aspect-[16/10]">
+                    <img
+                      src={assetPath("/images/clinica-fachada-lemonde.webp")}
+                      alt="Fachada do Edifício Le Monde Avenue em Ribeirão Preto"
+                      className="w-full h-full object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption className="px-2 pt-3 pb-1 text-xs text-slate-600">
+                    <strong className="text-[#0b1d33]">
+                      Edifício Le Monde Avenue
+                    </strong>{" "}
+                    — Rua Paschoal Bardaro, 1075, Jardim Botânico
+                  </figcaption>
+                </figure>
+              </Reveal>
+
+              <Reveal delay={0.18}>
+                <figure className="rounded-2xl bg-white p-2.5 ring-1 ring-[#0b1d33]/[0.05] overflow-hidden">
+                  <div className="overflow-hidden rounded-xl aspect-[16/10]">
+                    <img
+                      src={assetPath("/images/clinica-sala-espera.webp")}
+                      alt="Sala de espera da Clínica Vivant no 19º andar"
+                      className="w-full h-full object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption className="px-2 pt-3 pb-1 text-xs text-slate-600">
+                    <strong className="text-[#0b1d33]">
+                      Clínica Vivant (19º andar)
+                    </strong>{" "}
+                    — Recepção e sala de espera reservada
+                  </figcaption>
+                </figure>
+              </Reveal>
+            </div>
           </div>
         </section>
       </main>

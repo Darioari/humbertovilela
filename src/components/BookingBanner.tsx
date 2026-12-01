@@ -6,7 +6,7 @@ export function BookingBanner() {
   return (
     <section className="relative overflow-hidden bg-[#0b1d33] text-white py-24 sm:py-28">
       <img
-        src={assetPath("/images/clinica-vivant-ribeirao.jpg")}
+        src={assetPath("/images/clinica-sala-espera.webp")}
         alt="Clínica Vivant — Consultório em Ribeirão Preto"
         className="absolute inset-0 w-full h-full object-cover opacity-35"
       />

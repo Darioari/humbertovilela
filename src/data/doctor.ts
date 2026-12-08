@@ -33,13 +33,27 @@ export interface GalleryItem {
   caption: string;
 }
 
+export interface ScientificPublication {
+  id: string;
+  year: string;
+  journal: string;
+  title: string;
+  authors: string;
+  affiliation: string;
+  summary: string;
+  pdfPath: string;
+}
+
 export const DOCTOR_INFO = {
   name: "Dr. Humberto Vilela de Castro e Silva",
   shortName: "Dr. Humberto Vilela",
-  specialty: "Ortopedia e Traumatologia • Cirurgia do Ombro e Cotovelo",
+  specialty:
+    "Ortopedia e Traumatologia • Especialista em Cirurgia do Ombro e Cotovelo",
   crm: "CRM-SP 92937",
   rqe: "RQE 56611",
   societies: "Membro Titular SBOT e SBCOC",
+  sbcocCommission:
+    "Membro da Comissão de Relações Internacionais da SBCOC (Gestão 2026)",
   city: "Ribeirão Preto, SP",
   siteUrl: "https://www.humbertovilela.com",
   whatsappNumber: "5516997421502",
@@ -336,9 +350,9 @@ export const INTERNATIONAL_TIMELINE: TimelineItem[] = [
     country: "Brasil",
     countryCode: "BR",
     title: "Formação Acadêmica e Residência de Excelência",
-    institution: "FAMERP • UFTM • EPM/UNIFESP • USP Ribeirão Preto",
+    institution: "FAMERP • UFTM • EPM/UNIFESP • Hospital Ortopédico (BH) • USP Ribeirão Preto",
     description:
-      "Graduação na FAMERP (São José do Rio Preto), Residência em Ortopedia na UFTM (Uberaba), Especialização em Cirurgia do Ombro na Escola Paulista de Medicina (UNIFESP) com os Drs. Eduardo Carrera e Marcelo Matsumoto, complementação em Belo Horizonte com o Dr. Glaydson Godinho e Mestrado pela USP Ribeirão Preto.",
+      "Graduação na FAMERP (São José do Rio Preto), Residência em Ortopedia na UFTM (Uberaba), Especialização em Cirurgia do Ombro e Cotovelo na Escola Paulista de Medicina (EPM/UNIFESP, 2000) com os Drs. Eduardo Carrera e Marcelo Matsumoto, complementação no Hospital Ortopédico de Belo Horizonte com o Dr. Glaydson Godinho e Mestrado pela USP Ribeirão Preto.",
   },
   {
     id: "chile",
@@ -349,17 +363,18 @@ export const INTERNATIONAL_TIMELINE: TimelineItem[] = [
     institution: "Hospital del Trabajador — Santiago",
     mentor: "Dr. Eduardo Zamudio (discípulo do Prof. Watanabe, pioneiro mundial da artroscopia)",
     description:
-      "Imersão intensiva em cirurgia artroscópica reconstrutiva em um dos principais centros de traumatologia da América Latina.",
+      "Fellowship intensivo em cirurgia artroscópica reconstrutiva em um dos principais centros de traumatologia da América Latina.",
   },
   {
     id: "eua-2004",
-    period: "2004",
+    period: "Fellowships & Observerships",
     country: "Estados Unidos",
     countryCode: "US",
-    title: "Imersão em Artroscopia na Califórnia e New Jersey",
-    institution: "Southern California Orthopedic Institute (SCOI), Tri-City Medical Center e Universidade de Princeton",
+    title: "Fellowships e Observerships na Califórnia e New Jersey",
+    institution:
+      "Tri-City Hospital (Dr. James Esch) • SCOI (Southern California Orthopedic Institute) • Princeton University",
     description:
-      "Aperfeiçoamento em técnicas artroscópicas modernas nos Estados Unidos, absorvendo protocolos de precisão cirúrgica e reabilitação.",
+      "Fellowship na Califórnia no Tri-City Hospital com o Dr. James Esch, visitas curtas (observership) no Southern California Orthopedic Institute (SCOI) e passagem acadêmica em New Jersey (Princeton University) — estágios de observação e atualização científica, sem prática médica assistencial nos EUA.",
   },
   {
     id: "franca",
@@ -368,21 +383,23 @@ export const INTERNATIONAL_TIMELINE: TimelineItem[] = [
     countryCode: "FR",
     title: "Fellowship com Referência Mundial em Ombro",
     institution: "Centre Orthopédique Santy — Lyon",
-    mentor: "Dr. Gilles Walch (pioneiro na artroplastia reversa e na cirurgia de Latarjet)",
+    mentor:
+      "Dr. Gilles Walch (referência internacional em artroplastias reversas e cirurgias de Latarjet)",
     description:
-      "Vivência direta com a escola francesa de cirurgia do ombro, referência global em instabilidade glenoumeral e próteses.",
+      "Fellowship com vivência direta na escola francesa de cirurgia do ombro, referência global em instabilidade glenoumeral e próteses.",
   },
   {
     id: "alabama",
     period: "2011–2012",
     country: "Estados Unidos",
     countryCode: "US",
-    title: "Pesquisa Biomecânica na Universidade do Alabama",
+    title: "Pesquisa Biomecânica na Universidade do Alabama (UAB)",
     institution: "University of Alabama at Birmingham (UAB)",
-    mentor: "Dr. Brent A. Ponce",
+    mentor:
+      "Dr. Brent A. Ponce — Chairperson da AO Sports, ex-professor da UAB e atual professor de Ortopedia na MUSC Health (Carolina do Sul)",
     highlight: "Prêmio de Melhor Tema Livre — XX Congresso SLAHOC (2014)",
     description:
-      'Estudo biomecânico em cadáveres ("Bicortical Anchors, a New Principle") a convite do Dr. Brent A. Ponce, premiado internacionalmente no Congresso Latino-Americano de Ombro e Cotovelo.',
+      'Idas para execução de estudo biomecânico em cadáveres ("Bicortical Anchors, a New Principle") a convite do Dr. Brent A. Ponce (Chairperson da AO Sports, ex-professor do Departamento de Ortopedia da UAB e atual professor da Medical University of South Carolina — MUSC Health), trabalho premiado internacionalmente no Congresso Latino-Americano de Ombro e Cotovelo.',
   },
   {
     id: "alemanha-austria",
@@ -401,10 +418,40 @@ export const INTERNATIONAL_TIMELINE: TimelineItem[] = [
     period: "2021–2025",
     country: "Portugal & Espanha",
     countryCode: "PT / ES",
-    title: "Atuação Assistencial e Colaboração Científica Europeia",
+    title: "Atuação Assistencial e Pesquisa Científica Europeia",
     institution: "Hospitais de Elvas, Garcia de Orta e Évora (PT) • Univ. da Extremadura, Badajoz (ES)",
     description:
-      "Atuação médica assistencial em hospitais de Portugal e colaboração científica contínua com a Universidade da Extremadura, mantendo atualização constante integrada ao consultório em Ribeirão Preto.",
+      "Medicina assistencial em hospitais de Portugal e pesquisa científica contínua com a Universidade da Extremadura (Espanha), mantendo conexão online constante com o consultório em Ribeirão Preto para discussão de casos e orientação clínica.",
+  },
+];
+
+export const SCIENTIFIC_PUBLICATIONS: ScientificPublication[] = [
+  {
+    id: "periprosthetic-fractures-rtsa-2025",
+    year: "2025",
+    journal: "International Journal of Orthopaedics Research • Vol. 7, Issue 1",
+    title:
+      "Comminuted Periprosthetic Fractures in an Elderly Patient, challenges in management surgical planning: A case report",
+    authors:
+      "Dr. Humberto Vilela de Castro e Silva, Dr. Joaquim Barbas Pires, Dr. José Ignacio Pérez Chavez",
+    affiliation: "Hospital de Elvas, Unidade Local de Saúde do Alto Alentejo — Portugal",
+    summary:
+      "Relato de caso e revisão técnica sobre revisão de artroplastia reversa do ombro com haste longa cimentada em fratura periprotética cominutiva complexa.",
+    pdfPath: "/artigos/artigo-revisao-reversa-2025.pdf",
+  },
+  {
+    id: "quadrilateral-space-syndrome-suprascapular",
+    year: "Artigo Científico",
+    journal: "International Journal of Orthopaedics Research",
+    title:
+      "Quadrilateral space syndrome and acute suprascapular neuropathy: Diagnosis and surgical treatment",
+    authors:
+      "Humberto Vilela de Castro e Silva, José Filipe Salreta, Felipe de Souza Serenza, Anamaria S Oliveira, Pradeep Albert",
+    affiliation:
+      "Hospital Ordem Terceira (Lisboa), Hospital Garcia de Orta (Almada), USP Ribeirão Preto (Brasil) & Orlando College of Osteopathic Medicine (EUA)",
+    summary:
+      "Diagnóstico clínico, por ressonância e eletroneuromiografia, e tratamento artroscópico da associação rara entre síndrome do espaço quadrilateral e neuropatia aguda do nervo supraescapular.",
+    pdfPath: "/artigos/quadrilateral-space-syndrome-suprascapular-neuropathy.pdf",
   },
 ];
 
@@ -449,10 +496,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "scoi",
     image: "/images/galeria-scoi.jpg",
     location: "Califórnia, EUA",
-    year: "2004",
+    year: "Observership",
     title: "Southern California Orthopedic Institute (SCOI)",
     caption:
-      "Imersão em artroscopia do ombro na Califórnia, integrando técnicas americanas à prática clínica.",
+      "Observership em artroscopia do ombro na Califórnia, acompanhando protocolos americanos de cirurgia do ombro.",
   },
   {
     id: "chile",

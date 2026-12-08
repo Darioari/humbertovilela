@@ -94,24 +94,24 @@ export default function HomePage() {
                     <span className="text-[#d7b686]">•</span>
                     <span>Traumatologia</span>
                     <span className="text-[#d7b686]">•</span>
-                    <span>Cirurgia do Ombro</span>
-                    <span className="text-[#d7b686]">•</span>
-                    <span>Cotovelo</span>
+                    <span>Especialista em Cirurgia do Ombro e Cotovelo</span>
                   </p>
                 </Reveal>
 
                 <Reveal delay={0.24}>
                   <p className="text-sm sm:text-base text-slate-200/85 leading-relaxed max-w-[52ch]">
-                    Especialista em Ortopedia e Traumatologia com atuação em
-                    Cirurgia do Ombro e Cotovelo, formação nos principais centros
-                    da Europa e EUA, mestrado pela USP e mais de duas décadas de
+                    Especialista em Ortopedia e Traumatologia e em Cirurgia do
+                    Ombro e Cotovelo, com Especialização pela Escola Paulista de
+                    Medicina (EPM/UNIFESP), Mestrado pela USP, fellowships e
+                    pesquisa na Europa e EUA e mais de duas décadas de
                     experiência.
                   </p>
                 </Reveal>
 
                 <Reveal delay={0.28}>
                   <p className="text-[11px] uppercase tracking-[0.16em] text-slate-400 font-semibold">
-                    {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe}
+                    {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe} •{" "}
+                    {DOCTOR_INFO.sbcocCommission}
                   </p>
                 </Reveal>
 
@@ -157,10 +157,10 @@ export default function HomePage() {
                     </div>
                     <div className="pl-4 sm:pl-6">
                       <p className="font-serif text-2xl sm:text-4xl font-normal text-[#d7b686] leading-none">
-                        USP
+                        USP &amp; EPM
                       </p>
                       <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80">
-                        Mestrado &amp; EPM
+                        Mestrado &amp; Espec. (2000)
                       </p>
                     </div>
                   </div>
@@ -496,8 +496,10 @@ export default function HomePage() {
                   </h2>
                   <p className="text-base text-slate-600 leading-relaxed max-w-2xl">
                     Fellowships em Lyon (França) com o Dr. Gilles Walch,
-                    Califórnia e Alabama (EUA), Alemanha e Áustria (Bolsa DVSE),
-                    Chile, Portugal e Espanha.
+                    Califórnia (Tri-City Hospital e SCOI) e New Jersey
+                    (Princeton), pesquisa na UAB — Alabama (EUA), Alemanha e
+                    Áustria (Bolsa DVSE), Chile, medicina assistencial em
+                    Portugal e pesquisa na Espanha.
                   </p>
                 </div>
                 <div className="lg:col-span-4 flex lg:justify-end">

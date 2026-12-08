@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, GraduationCap, ShieldCheck } from "lucide-react";
+import { ArrowRight, ExternalLink, FileText, GraduationCap, ShieldCheck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { DoctorPortraitCard } from "@/components/DoctorPortraitCard";
 import { Reveal } from "@/components/Reveal";
 import { BookingBanner } from "@/components/BookingBanner";
-import { DOCTOR_INFO, PHILOSOPHY_PILLARS } from "@/data/doctor";
+import { assetPath } from "@/lib/assets";
+import {
+  DOCTOR_INFO,
+  PHILOSOPHY_PILLARS,
+  SCIENTIFIC_PUBLICATIONS,
+} from "@/data/doctor";
 
 export const metadata: Metadata = {
   title: "Dr. Humberto Vilela — Formação e Filosofia Médica",
@@ -25,13 +30,13 @@ const BRAZIL_TRAINING = [
     institution: "UFTM — Universidade Federal do Triângulo Mineiro (Uberaba)",
   },
   {
-    stage: "Especialização em Cirurgia do Ombro",
+    stage: "Especialização em Cirurgia do Ombro e Cotovelo",
     institution:
-      "Escola Paulista de Medicina (EPM/UNIFESP) — Drs. Eduardo Carrera e Marcelo Matsumoto",
+      "Escola Paulista de Medicina (EPM/UNIFESP, ano 2000) — Drs. Eduardo Carrera e Marcelo Matsumoto",
   },
   {
     stage: "Complementação em Cirurgia do Ombro",
-    institution: "Belo Horizonte — Dr. Glaydson Godinho",
+    institution: "Hospital Ortopédico (Belo Horizonte) — Dr. Glaydson Godinho",
   },
   {
     stage: "Mestrado Acadêmico",
@@ -60,8 +65,9 @@ export default function DrHumbertoPage() {
               </h1>
             </Reveal>
             <Reveal delay={0.25}>
-              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe} • {DOCTOR_INFO.societies}
+              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
+                {DOCTOR_INFO.crm} • {DOCTOR_INFO.rqe} • {DOCTOR_INFO.societies}{" "}
+                • {DOCTOR_INFO.sbcocCommission}
               </p>
             </Reveal>
           </div>
@@ -83,20 +89,24 @@ export default function DrHumbertoPage() {
               </Reveal>
               <Reveal delay={0.2}>
                 <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-                  Especialista em Ortopedia e Traumatologia com subespecialidade
-                  em Cirurgia do Ombro e Cotovelo, sua prática une o rigor
-                  acadêmico da escola paulista à vivência cirúrgica nos
-                  principais centros da Europa e dos Estados Unidos.
+                  Especialista em Ortopedia e Traumatologia e em Cirurgia do
+                  Ombro e Cotovelo, sua prática une o rigor acadêmico da Escola
+                  Paulista de Medicina (EPM/UNIFESP) e do Mestrado pela USP à
+                  atuação assistencial e científica na Europa (Portugal,
+                  Espanha, França, Alemanha e Áustria) e a fellowships,
+                  observerships e pesquisa nos Estados Unidos e Chile.
                 </p>
               </Reveal>
               <Reveal delay={0.25}>
-                <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-[#0b1d33]">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs sm:text-sm text-[#0b1d33]">
                   <ShieldCheck className="w-4 h-4 text-[#a67c46]" strokeWidth={1.5} />
                   <span>{DOCTOR_INFO.crm}</span>
                   <span className="text-slate-300">•</span>
                   <span>{DOCTOR_INFO.rqe}</span>
                   <span className="text-slate-300">•</span>
                   <span>{DOCTOR_INFO.societies}</span>
+                  <span className="text-slate-300">•</span>
+                  <span>{DOCTOR_INFO.sbcocCommission}</span>
                 </div>
               </Reveal>
               <Reveal delay={0.3}>
@@ -232,6 +242,71 @@ export default function DrHumbertoPage() {
                 </div>
               </div>
             </Reveal>
+          </div>
+        </section>
+
+        {/* Publicações Científicas */}
+        <section id="publicacoes" className="py-20 sm:py-24 bg-[#faf9f6]">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-3xl mb-12">
+              <Reveal delay={0.05}>
+                <span className="inline-flex items-center gap-2 rounded-[6px] bg-white ring-1 ring-[#0b1d33]/10 px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-[#a67c46] font-semibold mb-3">
+                  Produção Acadêmica
+                </span>
+              </Reveal>
+              <Reveal delay={0.12}>
+                <h2 className="font-serif text-3xl sm:text-4xl text-[#0b1d33] font-normal">
+                  Publicações Científicas
+                </h2>
+              </Reveal>
+              <Reveal delay={0.18}>
+                <p className="mt-3 text-base text-slate-600 leading-relaxed">
+                  Artigos publicados em periódicos internacionais de ortopedia e
+                  cirurgia do ombro, disponíveis na íntegra em PDF.
+                </p>
+              </Reveal>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {SCIENTIFIC_PUBLICATIONS.map((pub, idx) => (
+                <Reveal key={pub.id} delay={idx * 0.08}>
+                  <article className="h-full rounded-2xl bg-white p-7 ring-1 ring-[#0b1d33]/[0.06] flex flex-col justify-between">
+                    <div>
+                      <div className="flex items-center gap-2.5 text-[11px] uppercase tracking-[0.14em] font-semibold text-[#a67c46]">
+                        <FileText className="w-4 h-4 shrink-0" strokeWidth={1.6} />
+                        <span>{pub.year}</span>
+                        <span className="text-slate-300">•</span>
+                        <span className="truncate">{pub.journal}</span>
+                      </div>
+                      <h3 className="font-serif text-xl text-[#0b1d33] mt-3 leading-snug">
+                        {pub.title}
+                      </h3>
+                      <p className="mt-2.5 text-xs font-medium text-slate-500">
+                        {pub.authors}
+                      </p>
+                      <p className="mt-1 text-xs text-slate-400">
+                        {pub.affiliation}
+                      </p>
+                      <p className="mt-4 text-sm text-slate-600 leading-relaxed">
+                        {pub.summary}
+                      </p>
+                    </div>
+
+                    <div className="mt-6 pt-5 border-t border-slate-100">
+                      <a
+                        href={assetPath(pub.pdfPath)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-lg bg-[#0b1d33] px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.12em] text-white hover:bg-[#132a47] transition-colors"
+                      >
+                        <span>Ler Artigo Completo (PDF)</span>
+                        <ExternalLink className="w-3.5 h-3.5" strokeWidth={1.6} />
+                      </a>
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
           </div>
         </section>
 

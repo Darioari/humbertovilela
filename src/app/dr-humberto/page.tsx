@@ -90,11 +90,9 @@ export default function DrHumbertoPage() {
               <Reveal delay={0.2}>
                 <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                   Especialista em Ortopedia e Traumatologia e em Cirurgia do
-                  Ombro e Cotovelo, sua prática une o rigor acadêmico da Escola
-                  Paulista de Medicina (EPM/UNIFESP) e do Mestrado pela USP à
-                  atuação assistencial e científica na Europa (Portugal,
-                  Espanha, França, Alemanha e Áustria) e a fellowships,
-                  observerships e pesquisa nos Estados Unidos e Chile.
+                  Ombro e Cotovelo, sua prática une a exigência acadêmica da
+                  Escola Paulista à vivência cirúrgica nos principais centros da
+                  Europa e dos Estados Unidos.
                 </p>
               </Reveal>
               <Reveal delay={0.25}>

@@ -25,7 +25,7 @@ export function getHomeJsonLd() {
         url: DOCTOR_INFO.siteUrl,
         image: `${DOCTOR_INFO.siteUrl}/images/clinica-vivant-ribeirao.jpg`,
         description:
-          "Médico ortopedista especialista em cirurgia do ombro e cotovelo em Ribeirão Preto, SP. Formação internacional em 7 países, Mestrado pela USP Ribeirão Preto e Especialização pela EPM/UNIFESP.",
+          "Médico ortopedista especialista em cirurgia do ombro e cotovelo em Ribeirão Preto, SP. Formação internacional em 5 países, Mestrado pela USP Ribeirão Preto e Especialização pela EPM/UNIFESP.",
         medicalSpecialty: ["Orthopedic", "ShoulderSurgery"],
         identifier: [
           {

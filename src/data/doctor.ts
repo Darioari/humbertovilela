@@ -79,7 +79,7 @@ export const AUTHORITY_PILLARS = [
     label: "de experiência em ortopedia e traumatologia",
   },
   {
-    metric: "7 Países",
+    metric: "5 Países",
     label: "de vivência clínica e acadêmica (EUA, França, Alemanha, Áustria, Chile, Portugal e Espanha)",
   },
   {
@@ -384,7 +384,7 @@ export const INTERNATIONAL_TIMELINE: TimelineItem[] = [
     title: "Fellowship com Referência Mundial em Ombro",
     institution: "Centre Orthopédique Santy — Lyon",
     mentor:
-      "Dr. Gilles Walch (referência internacional em artroplastias reversas e cirurgias de Latarjet)",
+      "Dr. Gilles Walch (referência internacional em cirurgia de artroplastia reversa e cirurgia de Latarjet)",
     description:
       "Fellowship com vivência direta na escola francesa de cirurgia do ombro, referência global em instabilidade glenoumeral e próteses.",
   },
@@ -396,10 +396,10 @@ export const INTERNATIONAL_TIMELINE: TimelineItem[] = [
     title: "Pesquisa Biomecânica na Universidade do Alabama (UAB)",
     institution: "University of Alabama at Birmingham (UAB)",
     mentor:
-      "Dr. Brent A. Ponce — Chairperson da AO Sports, ex-professor da UAB e atual professor de Ortopedia na MUSC Health (Carolina do Sul)",
+      "Dr. Brent A. Ponce — Chairperson AO Sports, ex-professor UAB (University of Alabama at Birmingham) e atual professor da Medical University of South Carolina (MUSC)",
     highlight: "Prêmio de Melhor Tema Livre — XX Congresso SLAHOC (2014)",
     description:
-      'Idas para execução de estudo biomecânico em cadáveres ("Bicortical Anchors, a New Principle") a convite do Dr. Brent A. Ponce (Chairperson da AO Sports, ex-professor do Departamento de Ortopedia da UAB e atual professor da Medical University of South Carolina — MUSC Health), trabalho premiado internacionalmente no Congresso Latino-Americano de Ombro e Cotovelo.',
+      'Estudo biomecânico em cadáveres ("Bicortical Anchors, a New Principle") a convite do Dr. Brent A. Ponce, Chairperson AO Sports, ex-professor da UAB (University of Alabama at Birmingham) e atual professor da Medical University of South Carolina (MUSC), sendo o estudo premiado internacionalmente no Congresso Latino-Americano de Cirurgia do Ombro e Cotovelo em Montevidéu em 2014.',
   },
   {
     id: "alemanha-austria",

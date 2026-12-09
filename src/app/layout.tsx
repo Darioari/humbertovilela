@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: `%s | ${DOCTOR_INFO.shortName} — Ortopedia`,
   },
   description:
-    "Dr. Humberto Vilela de Castro e Silva (CRM-SP 92937 • RQE 56611). Médico especialista em Ortopedia e Traumatologia em Ribeirão Preto, com subespecialidade em Cirurgia do Ombro e Cotovelo, formação internacional em 7 países e Mestrado pela USP.",
+    "Dr. Humberto Vilela de Castro e Silva (CRM-SP 92937 • RQE 56611). Médico especialista em Ortopedia e Traumatologia em Ribeirão Preto, com subespecialidade em Cirurgia do Ombro e Cotovelo, formação internacional em 5 países e Mestrado pela USP.",
   keywords: [
     "ortopedista especialista em ombro Ribeirão Preto",
     "cirurgia do ombro Ribeirão Preto",

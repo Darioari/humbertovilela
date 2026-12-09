@@ -138,29 +138,37 @@ export default function HomePage() {
                 </Reveal>
 
                 <Reveal delay={0.38}>
-                  <div className="mt-4 pt-6 border-t border-white/10 grid grid-cols-3 divide-x divide-[#d7b686]/25 max-w-lg">
-                    <div className="pr-4 sm:pr-6">
-                      <p className="font-serif text-2xl sm:text-4xl font-normal text-[#d7b686] leading-none">
+                  <div className="mt-4 pt-6 border-t border-white/10 grid grid-cols-2 sm:flex sm:flex-wrap sm:items-start gap-x-5 lg:gap-x-6 gap-y-5 max-w-2xl">
+                    <div>
+                      <p className="font-serif text-2xl sm:text-3xl xl:text-4xl font-normal text-[#d7b686] leading-none">
                         <CountUp target={20} prefix="+" durationMs={1500} />
                       </p>
                       <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80">
                         Anos de Exp.
                       </p>
                     </div>
-                    <div className="px-4 sm:px-6">
-                      <p className="font-serif text-2xl sm:text-4xl font-normal text-[#d7b686] leading-none">
-                        <CountUp target={7} durationMs={1100} />
+                    <div className="sm:border-l sm:border-[#d7b686]/25 sm:pl-5 lg:pl-6">
+                      <p className="font-serif text-2xl sm:text-3xl xl:text-4xl font-normal text-[#d7b686] leading-none">
+                        <CountUp target={5} durationMs={1100} />
                       </p>
                       <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80">
                         Países de Formação
                       </p>
                     </div>
-                    <div className="pl-4 sm:pl-6">
-                      <p className="font-serif text-2xl sm:text-4xl font-normal text-[#d7b686] leading-none">
-                        USP &amp; EPM
+                    <div className="sm:border-l sm:border-[#d7b686]/25 sm:pl-5 lg:pl-6">
+                      <p className="font-serif text-2xl sm:text-3xl xl:text-4xl font-normal text-[#d7b686] leading-none">
+                        USP
                       </p>
                       <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80">
-                        Mestrado &amp; Espec. (2000)
+                        Mestrado
+                      </p>
+                    </div>
+                    <div className="sm:border-l sm:border-[#d7b686]/25 sm:pl-5 lg:pl-6">
+                      <p className="font-serif text-2xl sm:text-3xl xl:text-4xl font-normal text-[#d7b686] leading-none whitespace-nowrap">
+                        EPM – UNIFESP
+                      </p>
+                      <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80 max-w-[20ch]">
+                        Especialização em Cirurgia do Ombro e Cotovelo
                       </p>
                     </div>
                   </div>
@@ -322,18 +330,24 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
               <Reveal delay={0.08} className="lg:col-span-7">
-                <div className="relative rounded-2xl overflow-hidden aspect-[16/10] bg-[#0b1d33] group">
-                  <img
-                    src={assetPath("/images/clinica-lounge.webp")}
-                    alt="Consultório Clínica Vivant em Ribeirão Preto"
-                    className="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0b1d33]/85 via-[#0b1d33]/20 to-transparent" />
-                  <div className="absolute bottom-0 inset-x-0 p-7 sm:p-8 text-white">
+                <div className="rounded-2xl overflow-hidden bg-[#0b1d33] h-full flex flex-col justify-between ring-1 ring-[#0b1d33]/10">
+                  <div className="relative aspect-video w-full bg-black">
+                    <video
+                      src={assetPath("/videos/dr-humberto-ortopedista.mp4")}
+                      poster={assetPath("/images/clinica-lounge.webp")}
+                      controls
+                      playsInline
+                      preload="metadata"
+                      className="w-full h-full object-cover"
+                    >
+                      Seu navegador não suporta a reprodução de vídeo.
+                    </video>
+                  </div>
+                  <div className="p-7 sm:p-8 text-white">
                     <p className="font-serif text-2xl sm:text-3xl font-normal">
                       Diagnóstico preciso, conduta serena
                     </p>
-                    <p className="mt-2 text-sm text-slate-200 max-w-md">
+                    <p className="mt-2 text-sm text-slate-300 max-w-xl leading-relaxed">
                       Exame físico minucioso aliado à leitura cuidadosa das suas
                       imagens — tratando o paciente, não apenas o laudo.
                     </p>
@@ -488,18 +502,20 @@ export default function HomePage() {
               <div className="rounded-2xl bg-white p-8 sm:p-12 ring-1 ring-[#0b1d33]/[0.05] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div className="lg:col-span-8 space-y-4">
                   <span className="inline-flex items-center gap-2 rounded-[6px] bg-[#faf9f6] ring-1 ring-[#0b1d33]/10 px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-[#a67c46] font-semibold">
-                    7 Países • 2003 – 2025
+                    5 Países • 2003 – 2025
                   </span>
                   <h2 className="font-serif text-3xl sm:text-4xl text-[#0b1d33] font-normal leading-tight">
                     Formação nos maiores centros do mundo — aplicada em Ribeirão
                     Preto.
                   </h2>
                   <p className="text-base text-slate-600 leading-relaxed max-w-2xl">
-                    Fellowships em Lyon (França) com o Dr. Gilles Walch,
-                    Califórnia (Tri-City Hospital e SCOI) e New Jersey
-                    (Princeton), pesquisa na UAB — Alabama (EUA), Alemanha e
-                    Áustria (Bolsa DVSE), Chile, medicina assistencial em
-                    Portugal e pesquisa na Espanha.
+                    Chile (Hospital del Trabajador), Califórnia (fellowship no
+                    Tri-City Hospital com o Dr. James Esch e imersão
+                    artroscópica em observership no SCOI — Southern California
+                    Orthopedic Institute), New Jersey (Princeton University —
+                    EUA), fellowship em Lyon (França) com o Dr. Gilles Walch,
+                    Alemanha e Áustria (Bolsa DVSE) e atuação profissional em
+                    Portugal.
                   </p>
                 </div>
                 <div className="lg:col-span-4 flex lg:justify-end">

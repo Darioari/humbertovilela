@@ -4,7 +4,7 @@ import { Footer } from "@/components/Footer";
 import { InternationalTimeline } from "@/components/InternationalTimeline";
 
 export const metadata: Metadata = {
-  title: "Trajetória Internacional em 7 Países",
+  title: "Trajetória Internacional em 5 Países",
   description:
     "Conheça os fellowships e pesquisas internacionais do Dr. Humberto Vilela nos EUA, França, Alemanha, Áustria, Chile, Portugal e Espanha.",
   alternates: { canonical: "/trajetoria/" },

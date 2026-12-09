@@ -334,7 +334,7 @@ export default function HomePage() {
                   <div className="relative aspect-video w-full bg-black">
                     <video
                       src={assetPath("/videos/dr-humberto-ortopedista.mp4")}
-                      poster={assetPath("/images/clinica-lounge.webp")}
+                      poster={assetPath("/images/video-capa-dr-humberto.jpg")}
                       controls
                       playsInline
                       preload="metadata"

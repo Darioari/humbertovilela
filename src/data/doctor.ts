@@ -461,7 +461,7 @@ export const SCIENTIFIC_PUBLICATIONS: ScientificPublication[] = [
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "walch",
-    image: "/images/galeria-walch.jpg",
+    image: "/images/entrevista/franca-gilles-walch-2009.jpg",
     location: "Lyon, França",
     year: "2009",
     title: "Ao lado do Dr. Gilles Walch",
@@ -470,25 +470,25 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "imhoff",
-    image: "/images/galeria-imhoff.jpg",
+    image: "/images/entrevista/tum-munique-imhoff-2014.jpg",
     location: "Munique, Alemanha",
     year: "2014",
-    title: "Com o Prof. Dr. Andreas Imhoff",
+    title: "Com o Prof. Dr. Andreas B. Imhoff",
     caption:
-      "Visita acadêmica pela Bolsa Internacional DVSE na Universidade Técnica de Munique (TUM), Alemanha.",
+      "Visita acadêmica pela Bolsa Internacional DVSE na Universidade Técnica de Munique (TUM), ao lado do Dr. Andreas B. Imhoff e do Dr. Guilherme Grizi Mouraria.",
   },
   {
     id: "ponce",
-    image: "/images/galeria-ponce.jpg",
-    location: "Alabama, EUA",
+    image: "/images/entrevista/eua-brent-ponce-alabama.png",
+    location: "Birmingham, Alabama, EUA",
     year: "2011–2012",
     title: "Pesquisa com o Dr. Brent A. Ponce",
     caption:
-      "Estudo biomecânico na Universidade do Alabama (UAB) que conquistou o Prêmio de Melhor Tema Livre no Congresso SLAHOC 2014.",
+      "Estudo biomecânico na Universidade do Alabama (UAB) que conquistou o Prêmio de Melhor Tema Livre no XX Congresso SLAHOC (2014).",
   },
   {
     id: "gohlke",
-    image: "/images/galeria-gohlke.jpg",
+    image: "/images/entrevista/bad-neustadt-gohlke-2014.jpg",
     location: "Bad Neustadt, Alemanha",
     year: "2014",
     title: "Ao lado do Dr. Frank Gohlke",
@@ -496,22 +496,58 @@ export const GALLERY_ITEMS: GalleryItem[] = [
       "Intercâmbio cirúrgico em artroplastia e reconstrução complexa do ombro durante o programa DVSE.",
   },
   {
+    id: "innsbruck",
+    image: "/images/entrevista/innsbruck-austria-2014.jpg",
+    location: "Innsbruck, Áustria",
+    year: "2014",
+    title: "Universidade de Innsbruck",
+    caption:
+      "Visita acadêmica na Áustria sob orientação do Dr. Wambacher durante o estágio internacional promovido pela DVSE.",
+  },
+  {
+    id: "lenich",
+    image: "/images/entrevista/alemanha-lenich-2014.jpg",
+    location: "Alemanha",
+    year: "2014",
+    title: "Ao lado do Dr. Andreas Lenich",
+    caption:
+      "Visita acadêmica na Alemanha ao lado do Dr. Andreas Lenich e do Dr. Guilherme Grizi Mouraria pelo programa DVSE.",
+  },
+  {
     id: "scoi",
-    image: "/images/galeria-scoi.jpg",
-    location: "Califórnia, EUA",
-    year: "Observership",
+    image: "/images/entrevista/eua-scoi-van-nuys.jpg",
+    location: "Van Nuys, Califórnia, EUA",
+    year: "2004",
     title: "Southern California Orthopedic Institute (SCOI)",
     caption:
-      "Observership em artroscopia do ombro na Califórnia, acompanhando protocolos americanos de cirurgia do ombro.",
+      "Observership em artroscopia do ombro na Califórnia, centro de referência conhecido pelo trabalho do Dr. Stephen Snyder.",
+  },
+  {
+    id: "guanche",
+    image: "/images/entrevista/eua-carlos-guanche.jpg",
+    location: "Califórnia, EUA",
+    year: "2004",
+    title: "Ao lado do Dr. Carlos Guanche",
+    caption:
+      "Visita profissional nos Estados Unidos durante o aperfeiçoamento em artroscopia do ombro.",
   },
   {
     id: "chile",
-    image: "/images/galeria-chile.jpg",
+    image: "/images/entrevista/chile-zamudio-equipe-2003.png",
+    location: "Santiago, Chile",
+    year: "2003",
+    title: "Equipe do Dr. Zamudio — Hospital del Trabajador",
+    caption:
+      "Fellowship no bloco operatório do Hospital del Trabajador com o Dr. Eduardo Zamudio, discípulo do Prof. Watanabe.",
+  },
+  {
+    id: "chile-fachada",
+    image: "/images/entrevista/chile-hospital-trabajador-2003.png",
     location: "Santiago, Chile",
     year: "2003",
     title: "Hospital del Trabajador — Santiago",
     caption:
-      "Fellowship em artroscopia com o Dr. Eduardo Zamudio, discípulo do Prof. Watanabe.",
+      "Registro em frente ao Hospital del Trabajador durante o período de intercâmbio profissional no Chile.",
   },
 ];
 

@@ -50,7 +50,7 @@ export function BlogExplorer() {
           <Reveal delay={0.25}>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-lg">
               Artigos educativos sobre ortopedia, reabilitação e orientações
-              práticas baseadas em mais de 20 anos de experiência clínica.
+              práticas baseadas em mais de 25 anos de experiência clínica.
             </p>
           </Reveal>
 

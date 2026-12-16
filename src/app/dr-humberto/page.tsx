@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { DoctorPortraitCard } from "@/components/DoctorPortraitCard";
 import { Reveal } from "@/components/Reveal";
 import { BookingBanner } from "@/components/BookingBanner";
+import { InterviewSection } from "@/components/InterviewSection";
 import { assetPath } from "@/lib/assets";
 import {
   DOCTOR_INFO,
@@ -307,6 +308,8 @@ export default function DrHumbertoPage() {
             </div>
           </div>
         </section>
+
+        <InterviewSection />
 
         <BookingBanner />
       </main>

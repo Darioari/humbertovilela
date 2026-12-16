@@ -63,10 +63,13 @@ export const DOCTOR_INFO = {
   phoneDisplay: "(16) 3621-8541",
   phoneHref: "tel:+551636218541",
   clinicName: "Clínica Vivant — Edifício Le Monde Avenue",
-  addressStreet: "Rua Paschoal Bardaro, 1075 — 19º andar (Laje Corporativa)",
+  addressStreet: "Rua Paschoal Bardaro, 1075 — Salas 191 e 192 (19º andar)",
   addressNeighborhood: "Jardim Botânico, Ribeirão Preto — SP",
   addressCep: "CEP 14021-655",
   hours: "Segunda a Sexta-feira, das 08h às 18h (com agendamento prévio)",
+  instagramHandle: "@drhumbertovilela",
+  instagramUrl: "https://www.instagram.com/drhumbertovilela",
+  facebookUrl: "https://www.facebook.com/share/1DvhfKjo3B/?mibextid=wwXIfr",
   mapsEmbedUrl:
     "https://www.google.com/maps?q=Rua+Paschoal+Bardaro+1075+Ribeirao+Preto+SP&output=embed",
   mapsLink:
@@ -75,7 +78,7 @@ export const DOCTOR_INFO = {
 
 export const AUTHORITY_PILLARS = [
   {
-    metric: "+20 Anos",
+    metric: "+25 Anos",
     label: "de experiência em ortopedia e traumatologia",
   },
   {

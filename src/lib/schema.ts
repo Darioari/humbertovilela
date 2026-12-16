@@ -54,11 +54,12 @@ export function getHomeJsonLd() {
           "Bolsa Internacional DVSE — Alemanha e Áustria (2014)",
         ],
         knowsAbout: PATHOLOGIES.map((p) => p.title),
+        sameAs: [DOCTOR_INFO.instagramUrl, DOCTOR_INFO.facebookUrl],
         telephone: "+55-16-3621-8541",
         worksFor: { "@id": clinicId },
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Rua Paschoal Bardaro, 1075 - 19º andar, Jardim Botânico",
+          streetAddress: "Rua Paschoal Bardaro, 1075 - Salas 191 e 192 (19º andar), Jardim Botânico",
           addressLocality: "Ribeirão Preto",
           addressRegion: "SP",
           postalCode: "14021-655",
@@ -74,7 +75,7 @@ export function getHomeJsonLd() {
         medicalSpecialty: "Orthopedic",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Rua Paschoal Bardaro, 1075 - 19º andar (Edifício Le Monde Avenue), Jardim Botânico",
+          streetAddress: "Rua Paschoal Bardaro, 1075 - Salas 191 e 192 (19º andar, Edifício Le Monde Avenue), Jardim Botânico",
           addressLocality: "Ribeirão Preto",
           addressRegion: "SP",
           postalCode: "14021-655",

@@ -141,7 +141,7 @@ export default function HomePage() {
                   <div className="mt-4 pt-6 border-t border-white/10 grid grid-cols-2 sm:flex sm:flex-wrap sm:items-start gap-x-5 lg:gap-x-6 gap-y-5 max-w-2xl">
                     <div>
                       <p className="font-serif text-2xl sm:text-3xl xl:text-4xl font-normal text-[#d7b686] leading-none">
-                        <CountUp target={20} prefix="+" durationMs={1500} />
+                        <CountUp target={25} prefix="+" durationMs={1500} />
                       </p>
                       <p className="mt-2 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.15em] text-slate-300/80">
                         Anos de Exp.
